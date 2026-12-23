@@ -2,7 +2,7 @@
 
 Daily Serverless Research Paper Discovery and Podcast Synthesis using Semantic Scholar API and Google NotebookLM.
 
-[![License: MIT](https://img.shields.org/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.org/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![GitHub Actions](https://img.shields.org/badge/CI-GitHub--Actions-blue)](https://github.com/lqSky7/PpodcastDaily/actions)
 
@@ -118,4 +118,4 @@ Edit `config.json` to customize your seed papers, topic preferences, and citatio
 
 ## License
 
-This project is open-source software licensed under the MIT License.
+Original work covered by the [license scope](LICENSE-SCOPE.md) is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE), a source-available license. Existing third-party rights and notices are preserved. Earlier MIT-granted rights remain unchanged.
